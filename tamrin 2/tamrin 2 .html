@@ -1,0 +1,130 @@
+<!-- Xrfan -->
+<!-- The key is performance -->
+
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xrfan form</title>
+    <link rel="fav icon" href="/sabz-fav.png">
+</head>
+<body>  
+   <!-- css -->
+       
+   <style>* {
+    /* استایل برا * زده پس برا همه چیز اعمال میشه */
+    padding: 0;
+    margin: 0;
+    
+    /* پدینگ و مارجین برا کل صفحه 0 باشه */
+    border: none;
+    outline: none;
+    font-family: shabnam fd , dana , verdana ;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+body{
+    /* فقط بر روی بدنه کل المنت ها و اتریبیوت ها اعمال بشه */
+    display: flex;
+    align-items: center;
+    /* همه چیز مرکز صفحه چیدمان بشه */
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #9978bd;
+    /* رنگ بک گراند */
+}
+form{
+    /* تغیرات فقط برای فرم ها ایجاد بشه */
+    background-color: #fff;
+    border-radius: 12px;
+    /* بردار گوشه گرد */
+    padding: 20px 28px;
+    width: 400px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"]{
+    /* اعمال برای اینپوت های تکست و ایمیل و پسورد */
+    width: 100%;
+    border: 1px solid #ded9ee;
+    padding: 16px;
+    border-radius: 8px;
+    color: #1b1b1b;
+    display: block;
+    transition: 180ms ease-in border-color;
+}
+input::placeholder{
+    /* تغیرات برای پلیس هولدر داخل چین */
+    color: grey;
+    font-weight: 300;
+}
+input:focus{
+    border-color: #89888b;
+}
+button[type="submit"],
+input[type="submit"]{
+    /* تغیرات برای دکمه های باتن و سابمیت */
+    background-color: #7a1dd0;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    display: block;
+    cursor: pointer;
+    width: 100%;
+}
+img{
+    /* تغیرات برا عکس ها */
+    display: block;
+    width: 140px;
+    margin: 0 auto;
+}</style>
+<!-- پایان -->
+<!-- css -->
+    <div style="margin-top: 30px;">
+       <!-- division -->
+         <form action="ورودی"> <!-- form of submit information -->
+             <img src="./xrfan logo white background.png" alt="">
+           <input type="text" placeholder="نام" name="username" required> 
+           <br>
+           <input type="email" placeholder="ایمیل" name="email" required> 
+          <br>
+           <input type="password" placeholder="رمز عبور" minlength="8" maxlength="8" name="password" required> 
+           <!--( max & min )length for how much char can type in this element -->
+          <br>
+           <input type="password" placeholder="تکرار رمز عبور" minlength="8" maxlength="8" required> 
+           <br>
+           <input type="checkbox" id="checkbox1">
+           <label for="checkbox1">من قوانین سایت <a href="">Xrfan</a> را میپذیرم</label>
+           <!-- input with id
+            label use id to have a rel with input
+             -->
+           <br>
+           <br>
+           <br>
+           <input type="submit" value="ثبت نام">
+         
+
+           <!-- submit butten -->
+        </form>
+        </form>
+        </form>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <footer style="text-align: center;">ساخته شده با ❤️ توسط Xrfan</footer>
+        <!-- footer div for end of site -->
+      <br>
+        <footer style="direction: ltr; text-align: center;">github : <a href="https://github.com/xrfanx">xrfanx</a></footer>
+        
+        <br>
+        <br>
+        <br>
+        <!-- division -->
+    </div>
+
+</body>
+</html>
+<!-- ---------------------------------------------------------------------------------------------------------------- -->
